@@ -1,0 +1,10 @@
+*.zip
+*.zip.part-*
+*.gguf
+models/
+llama.cpp/
+llama-server
+llama-server-*
+cloudflared
+__pycache__/
+*.log
